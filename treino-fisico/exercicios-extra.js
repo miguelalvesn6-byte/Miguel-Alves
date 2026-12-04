@@ -669,6 +669,9 @@
   ex("push-press", "Push press com barra", "barbell push press", "forca", ["barra"], "CR", "Ombros, tríceps, pernas (transferência)",
     ["Barra apoiada nos ombros, pegada um pouco mais aberta que os ombros, cotovelos ligeiramente à frente.", "Flete um pouco os joelhos com o tronco direito e estende logo as pernas com força.", "Aproveita o impulso para empurrar a barra até esticar os braços por cima da cabeça, com a cabeça a passar para a frente."],
     ["Dobrar os joelhos demasiado (vira agachamento)", "Lombar a arquear no fim", "Barra a ir para a frente da cara"], "Push press com halteres ou carga mais leve.", "Mais carga ou push jerk.", "3 × 5");
+  ex("russian-twist", "Russian twist com peso", "weighted russian twist", "core", ["halteres", "bola-medicinal"], "NCR", "Oblíquos, abdómen",
+    ["Sentado, tronco inclinado para trás a ≈45° e pés no chão (ou no ar para ser mais difícil).", "Segura o peso junto ao peito e roda o tronco para um lado e para o outro.", "O movimento vem do tronco, não só dos braços; peito aberto e costas direitas."],
+    ["Mexer só os braços", "Costas redondas", "Rodar à pressa sem controlo"], "Sem peso ou com os pés no chão.", "Mais peso ou pés no ar.", "3 × 20 (10/lado)");
   ex("burpee", "Burpee", "burpee", "forca", ["peso-corporal"], "CR", "Peitoral, ombros, pernas, core",
     ["Mãos no chão, pés para trás até à prancha.", "Peito ao chão (ou flexão) e volta à prancha.", "Pés à frente debaixo do corpo, levanta-te e salta com as mãos acima da cabeça."],
     ["Lombar a cair na prancha", "Aterrar pesado"], "Sem salto e sem peito ao chão.", "Burpee com salto à caixa.", "8–12 reps");

@@ -273,9 +273,9 @@
 
   // ======================= SEMANA 5 — PICO DE EXPRESSÃO DE POTÊNCIA =======================
   S(5, "A", "8–9",
-    "Pico de potência: agachamento pesado-leve com GHD carregado, pliometria reativa máxima (hurdle hops a 50–60 cm, drop jump a uma perna, depth jump de 40 cm para caixa) com lançamento para trás de 6 kg, e intervalos curtos em air bike e BikeErg.",
+    "Pico de potência: agachamento pesado-leve com GHD carregado, pliometria reativa máxima (hurdle hops a 50–60 cm, drop jump a uma perna, depth jump de 40 cm para caixa) com salto de agachamento com halteres, e 4 rondas com SkiErg, floor press, elevações, russian twist e farmer.",
     "Volume mínimo de saltos máximos, intensidade máxima, recuperação completa. Séries leves à máxima velocidade intencional; se a 1.ª dupla for RPE 9,5, baixa 5%.",
-    127,
+    139,
     [
       b(1, "Aquecimento", 5, AQUEC_A),
       b(2, "Pliometria", 20, [
@@ -284,17 +284,18 @@
         i("saltos-barreiras", "3 × 5 barreiras (50–60 cm, altura máxima)", "75 s", MAX("força reativa máxima em saltos contínuos")),
         i("drop-jump-unipodal", "2 × 3/perna (caixa de 20 cm)", "75 s", MAX("força reativa numa perna com contacto mínimo (RSI unilateral)")),
         i("depth-jump-caixa", "3 × 3 (queda de 40 cm → caixa de 60 cm)", "90 s", MAX("força reativa máxima transformada em salto vertical")),
-        i("lancamento-medicinal-tras", "3 × 3 (bola de 6 kg, mede a melhor)", "75 s", POT("potência máxima de extensão tripla (balístico mais pesado)"))
+        i("salto-agachamento", "3 × 4 com 2 halteres de 12–16 kg (altura máxima, aterragem suave)", "75 s", POT("potência com carga (força-velocidade)"))
       ]),
       b(3, "Força", 16, [
         i("agachamento-barra", "voltas 1–2 rampa (60% × 3, 80% × 1) · voltas 3–5: 2 reps a ≈88–90% · voltas 6–8: 3 reps a 60% à máxima velocidade", "resto do minuto", OBJ("expressão de força máxima e de velocidade (pesado-leve)")),
         i("ghd-abdominais", "10 reps com 5 kg ao peito", "resto do minuto", OBJ("força máxima dos flexores da anca e do abdómen"))
       ]),
-      b(4, "Condicionamento", 12, [
-        i("air-bike", "30 s forte (intervalos ímpares)", "90 s", OBJ("potência máxima de pernas e braços")),
-        i("bike-erg", "30 s forte a 95–110 rpm (intervalos pares)", "90 s", OBJ("potência de pedalada a cadência alta")),
-        i("treno-empurrar", "15 m pesado (após os ímpares)", "—", OBJ("força de extensão da anca e do joelho")),
-        i("elevacoes", "5 explosivas (após os pares)", "—", OBJ("potência de puxar vertical"))
+      b(4, "Condicionamento", 20, [
+        i("ski-erg", "15 cal", "—", OBJ("motor de corpo inteiro")),
+        i("floor-press", "10 reps (2 halteres)", "—", OBJ("força de empurrar horizontal")),
+        i("elevacoes", "6 reps", "—", OBJ("força de puxar vertical")),
+        i("russian-twist", "20 reps (10/lado) com 8–10 kg", "—", OBJ("força rotacional do tronco")),
+        i("farmer-carry", "40 m (2 × 28–32 kg)", "fim da ronda", OBJ("força de pega e rigidez do tronco sob carga"))
       ])
     ]);
 
@@ -468,9 +469,9 @@
     },
     "off-s5-dia1": {
       Aquecimento: AQ_A,
-      Pliometria: "20 min · 15 séries · elástico 30 s · máximo 75–90 s · potência 75 s · 127 contactos (57 máximos)",
+      Pliometria: "20 min · 15 séries · elástico 30 s · máximo 75–90 s · potência 75 s · 139 contactos (57 máximos)",
       "Força": "E2MOM 16 min · 8 voltas · pesado-leve: min ímpar agachamento, min par GHD com 5 kg",
-      Condicionamento: "6 intervalos · 30 s forte : 90 s · ímpares air bike + trenó, pares BikeErg + elevações"
+      Condicionamento: "4 rondas por tempo · SkiErg → floor press → elevações → russian twist → farmer · limite 20 min"
     },
     "off-s5-dia2": {
       Aquecimento: AQ_B,

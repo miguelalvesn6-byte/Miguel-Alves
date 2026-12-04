@@ -238,6 +238,7 @@
     "handstand-push-up": "https://www.youtube.com/watch?v=7wSZnHQZChI", // "Handstand Push Up Tutorial (HSPU) - Complete Progression" — Calisthenics & Weight Training
     "box-jump-over": "https://www.youtube.com/watch?v=COMymbLDWfs", // "Box Jump Over" — Camille Leblanc-Bazinet
     "push-press": "https://www.youtube.com/watch?v=iaBVSJm78ko", // "The Push Press" — CrossFit
+    "russian-twist": "https://www.youtube.com/watch?v=GWBMHvRaEtM", // "Russian Twist Weighted // TriDot Strength Drill Series" — TriDot Triathlon Training
   };
   if (typeof EXERCICIOS === 'undefined') return;
   EXERCICIOS.forEach(e => { if (V[e.id] && !e.video) e.video = V[e.id]; });
