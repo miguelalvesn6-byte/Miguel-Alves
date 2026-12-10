@@ -348,29 +348,27 @@
       b(4, "Condicionamento", 20, REFERENCIA(true))
     ]);
 
-  S(6, "B", "6 (teste: 9)",
-    "Descarga e teste: teste RSI no drop jump, reteste do salto em comprimento e dos 5 bounds, tripla máxima no peso morto e um AMRAP leve.",
-    "Teste pelo menos 72 h depois do Dia A. Pliometria de descarga: só os testes e pouco volume à volta deles. Tripla a RPE 9; se as costas arredondarem, a série termina aí. 1RM estimado ≈ carga × 1,10. AMRAP a RPE 6.",
-    80,
+  S(6, "B", "7",
+    "Descarga: pogo, salto em comprimento (reteste), depth jump de caixa para caixa e salto de agachamento com halteres; peso morto 3 × 3 com trenó; e 4 rondas com SkiErg, farmer, press com halteres e swings.",
+    "Pelo menos 72 h depois do Dia A. Salto em comprimento: regista a melhor marca e compara com a semana 1. Depth jump: deixa-te cair da caixa e salta logo para a caixa da frente. Peso morto 3 × 3 a RPE 8 (semana de descarga: não vás ao limite). Condicionamento a ritmo controlado (RPE 7).",
+    88,
     [
       b(1, "Aquecimento", 5, AQUEC_B),
-      b(2, "Pliometria", 17, [
-        i("pogo-frente", "2 × 15 (≈12 m)", "30 s", EL("rigidez do tornozelo a avançar com o pé debaixo da anca (primer)")),
-        i("skipping-altura", "2 × 6 skips (3/perna, fácil)", "45 s (volta a andar)", EL("impulso do tornozelo e da anca com joelho alto e braço oposto")),
-        i("drop-jump", "Teste RSI: 4 × 1 (caixa de 30 cm, mede altura e tempo de contacto)", "60 s", MAX("medir a força reativa (RSI)")),
-        i("salto-comprimento", "3 × 1 (reteste)", "60 s", MAX("medir a potência horizontal")),
-        i("multisaltos", "3 × 5 bounds a partir de parado (reteste: melhor distância)", "75 s (volta a andar)", MAX("medir a potência horizontal alternada (5 bounds)")),
-        i("kettlebell-swing", "2 × 6 explosivos (24 kg)", "45 s", POT("manter a potência balística da anca"))
+      b(2, "Pliometria", 14, [
+        i("pogo", "2 × 20", "30 s", EL("rigidez do tornozelo e contacto curto (primer)")),
+        i("salto-comprimento", "3 × 2 (reteste: regista a melhor)", "60 s", MAX("potência horizontal bilateral da anca com aterragem fixa")),
+        i("depth-jump-caixa", "3 × 5 (cai da caixa de 30 cm → ressalto para a caixa de 50 cm)", "75 s", MAX("força reativa: contacto curto e salto para a caixa")),
+        i("salto-agachamento", "3 × 4 com 2 halteres de 8–12 kg (altura máxima, aterragem suave)", "60 s", POT("potência com carga (força-velocidade)"))
       ]),
       b(3, "Força", 15, [
-        i("peso-morto", "50% × 5 · 65% × 3 · 75% × 2 · 85% × 1 · TESTE 3 reps @ RPE 9 (≈90–92%)", "resto da janela", OBJ("estimar o 1RM de peso morto")),
-        i("ghd-abdominais", "8 reps", "resto da janela", OBJ("manter a força do tronco"))
+        i("peso-morto", "rampa (50% × 5, 65% × 3, 75% × 2) · depois 3 × 3 a ≈85% (RPE 8)", "2–3 min (o trenó entra no descanso)", OBJ("força máxima de extensão da anca")),
+        i("treno-empurrar", "3 × 20 m pesado", "logo a seguir ao peso morto", OBJ("força de extensão da anca e do joelho com carga"))
       ]),
-      b(4, "Condicionamento", 10, [
-        i("remo-ergometro", "200 m fácil", "—", OBJ("motor leve de recuperação")),
-        i("farmer-carry", "40 m", "—", OBJ("força de pega e rigidez do tronco")),
-        i("kettlebell-clean-press", "3/braço leve", "—", OBJ("manter o padrão de potência da anca e empurrar")),
-        i("remada-invertida", "8 reps", "—", OBJ("força de puxar horizontal"))
+      b(4, "Condicionamento", 16, [
+        i("ski-erg", "15 cal", "—", OBJ("motor de corpo inteiro")),
+        i("farmer-carry", "40 m (2 × 28–32 kg)", "—", OBJ("força de pega e rigidez do tronco sob carga")),
+        i("press-ombro", "10 reps (2 halteres)", "—", OBJ("força de empurrar vertical")),
+        i("kettlebell-swing", "10 reps (24–32 kg)", "fim da ronda", OBJ("potência da extensão da anca"))
       ])
     ]);
 
@@ -487,9 +485,9 @@
     },
     "off-s6-dia2": {
       Aquecimento: AQ_B,
-      Pliometria: "17 min · 16 séries · teste RSI + reteste do comprimento e dos 5 bounds · 30–75 s · 80 contactos (descarga)",
-      "Força": "E3MOM 15 min · 5 voltas · rampa até à tripla de teste (RPE 9) + GHD em cada janela",
-      Condicionamento: "AMRAP 10 min · leve (RPE 6) · remo → farmer → KB clean & press → remada invertida"
+      Pliometria: "14 min · 11 séries · elástico 30 s · máximo 60–75 s · potência 60 s · 88 contactos (descarga)",
+      "Força": "Rampa + 3 séries · peso morto 3 reps + trenó 20 m · 2–3 min entre séries",
+      Condicionamento: "4 rondas por tempo · SkiErg → farmer → press com halteres → swings · limite 16 min"
     }
   };
   SESSOES.forEach((s) => {
