@@ -349,7 +349,7 @@
     ]);
 
   S(6, "B", "7",
-    "Descarga: pogo, salto em comprimento (reteste), depth jump de caixa para caixa e salto de agachamento com halteres; peso morto 3 × 3 com trenó; e 4 rondas com SkiErg, farmer, press com halteres e swings.",
+    "Descarga: pogo, salto em comprimento (reteste), depth jump de caixa para caixa e salto de agachamento com halteres; peso morto 3 × 3 com trenó; e 4 rondas com SkiErg, farmer, press com halteres, swings e GHD.",
     "Pelo menos 72 h depois do Dia A. Salto em comprimento: regista a melhor marca e compara com a semana 1. Depth jump: deixa-te cair da caixa e salta logo para a caixa da frente. Peso morto 3 × 3 a RPE 8 (semana de descarga: não vás ao limite). Condicionamento a ritmo controlado (RPE 7).",
     88,
     [
@@ -364,11 +364,12 @@
         i("peso-morto", "rampa (50% × 5, 65% × 3, 75% × 2) · depois 3 × 3 a ≈85% (RPE 8)", "2–3 min (o trenó entra no descanso)", OBJ("força máxima de extensão da anca")),
         i("treno-empurrar", "3 × 20 m pesado", "logo a seguir ao peso morto", OBJ("força de extensão da anca e do joelho com carga"))
       ]),
-      b(4, "Condicionamento", 16, [
+      b(4, "Condicionamento", 18, [
         i("ski-erg", "15 cal", "—", OBJ("motor de corpo inteiro")),
         i("farmer-carry", "40 m (2 × 28–32 kg)", "—", OBJ("força de pega e rigidez do tronco sob carga")),
         i("press-ombro", "10 reps (2 halteres)", "—", OBJ("força de empurrar vertical")),
-        i("kettlebell-swing", "10 reps (24–32 kg)", "fim da ronda", OBJ("potência da extensão da anca"))
+        i("kettlebell-swing", "10 reps (24–32 kg)", "—", OBJ("potência da extensão da anca")),
+        i("ghd-abdominais", "12 reps", "fim da ronda", OBJ("força dos flexores da anca e do abdómen"))
       ])
     ]);
 
@@ -487,7 +488,7 @@
       Aquecimento: AQ_B,
       Pliometria: "14 min · 11 séries · elástico 30 s · máximo 60–75 s · potência 60 s · 88 contactos (descarga)",
       "Força": "Rampa + 3 séries · peso morto 3 reps + trenó 20 m · 2–3 min entre séries",
-      Condicionamento: "4 rondas por tempo · SkiErg → farmer → press com halteres → swings · limite 16 min"
+      Condicionamento: "4 rondas por tempo · SkiErg → farmer → press com halteres → swings → GHD · limite 18 min"
     }
   };
   SESSOES.forEach((s) => {
