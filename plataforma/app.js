@@ -69,12 +69,17 @@
     const M = modalidadesPlan();
     return (M[mod] || M.triatlo || { fases: [] }).fases;
   }
-  // Programa off-season (treino-fisico/offseason-pessoal.js): 6 semanas × Dia A / Dia B.
+  // Programa off-season (treino-fisico/offseason-pessoal.js): N semanas × Dia A / Dia B.
   const CHAVE_PROGRAMA = "programa--offseason";
+  function semanasPrograma() {
+    const P = window.PROGRAMA_OFFSEASON || {};
+    return (P.semanas && P.semanas.length) || 6;
+  }
   function programaFase() {
     const P = window.PROGRAMA_OFFSEASON || {};
+    const n = semanasPrograma();
     return {
-      id: "programa", nome: P.nome || "Plano Miguel · off-season", semanas: "6 semanas", semanasNum: 6,
+      id: "programa", nome: P.nome || "Plano Miguel · off-season", semanas: `${n} semanas`, semanasNum: n,
       dias: [{ foco: "Dia A" }, { foco: "Dia B" }], programa: true
     };
   }
@@ -2359,7 +2364,7 @@
     const [faseId, nivelId] = chave.split("--");
     const prog = chave === CHAVE_PROGRAMA;
     const f = prog ? programaFase() : P && encontrarFase(faseId).fase;
-    const nv = prog ? { nome: "6 semanas × 2 sessões" } : P && P.niveis.find((x) => x.id === nivelId);
+    const nv = prog ? { nome: `${semanasPrograma()} semanas × 2 sessões` } : P && P.niveis.find((x) => x.id === nivelId);
     if (!f || !nv) {
       app().innerHTML = naoEncontrado("#biblioteca", "Biblioteca", "Fase não encontrada.");
       return;
@@ -2394,7 +2399,7 @@
           <legend>Calendário</legend>
           <div class="linha-campos">
             <label class="campo"><span>Começa na semana de</span><input id="pInicio" type="date" value="${esc(p.inicio)}" /></label>
-            <label class="campo"><span>Semanas</span><input id="pSemanas" type="number" inputmode="numeric" min="1" max="${prog ? 6 : 16}" value="${esc(p.semanas)}" /></label>
+            <label class="campo"><span>Semanas</span><input id="pSemanas" type="number" inputmode="numeric" min="1" max="${prog ? semanasPrograma() : 16}" value="${esc(p.semanas)}" /></label>
           </div>
           <div class="linha-campos">
             <label class="campo"><span>Dia 1 (${esc(f.dias[0].foco)})</span>${sel("pDia1", p.dia1)}</label>
@@ -2426,12 +2431,12 @@
     if (!p.inicio) return toast("Escolhe a data de início.");
     const [faseId, nivelId] = p.chave.split("--");
     const prog = p.chave === CHAVE_PROGRAMA;
-    if (prog) { p.semanas = Math.min(6, p.semanas); p.descarga = false; }
+    if (prog) { p.semanas = Math.min(semanasPrograma(), p.semanas); p.descarga = false; }
     const f = prog ? programaFase() : encontrarFase(faseId).fase;
     if (!f) return toast("Fase não encontrada.");
     const porId = Object.fromEntries(est.sessoes.map((s) => [s.id, s]));
     const sessaoDe = (dia, semana) => prog
-      ? porId[`off-s${Math.min(6, semana)}-dia${dia + 1}`]
+      ? porId[`off-s${Math.min(semanasPrograma(), semana)}-dia${dia + 1}`]
       : porId[f.sessoes[nivelId][dia]];
     const datas = datasPlano(p);
     if (datas.some(({ dia, semana }) => !sessaoDe(dia, semana))) return toast("Faltam sessões deste plano na biblioteca.");
@@ -2646,8 +2651,8 @@
         ${[["Plano Miguel · off-season força e potência", (s) => s.programa], ["Em casa · só peso do corpo ou pouco material", (s) => s.casa], ["Sessões curtas e blocos", (s) => !s.nivel && !s.casa && !s.programa]].map(([grupo, filtro]) => `
         <h2 class="titulo-secao">${grupo}</h2>
         ${grupo.startsWith("Plano Miguel") && est.sessoes.some((x) => x.programa) ? `
-        <p class="muted-grupo">${esc((window.PROGRAMA_OFFSEASON && window.PROGRAMA_OFFSEASON.objetivo) || "6 semanas, 2 sessões por semana.")}</p>
-        <div class="fase-acoes"><a class="btn primario pequeno" href="#programa-offseason">Atribuir o Plano Miguel (6 semanas)</a></div>` : ""}
+        <p class="muted-grupo">${esc((window.PROGRAMA_OFFSEASON && window.PROGRAMA_OFFSEASON.objetivo) || `${semanasPrograma()} semanas, 2 sessões por semana.`)}</p>
+        <div class="fase-acoes"><a class="btn primario pequeno" href="#programa-offseason">Atribuir o Plano Miguel (${semanasPrograma()} semanas)</a></div>` : ""}
         <div class="lista-sessoes">
           ${est.sessoes.filter(filtro).map((s) => `
             <a class="cartao-sessao" href="#m-${esc(s.id)}">
