@@ -239,6 +239,7 @@
     "box-jump-over": "https://www.youtube.com/watch?v=COMymbLDWfs", // "Box Jump Over" — Camille Leblanc-Bazinet
     "push-press": "https://www.youtube.com/watch?v=iaBVSJm78ko", // "The Push Press" — CrossFit
     "russian-twist": "https://www.youtube.com/watch?v=GWBMHvRaEtM", // "Russian Twist Weighted // TriDot Strength Drill Series" — TriDot Triathlon Training
+    "remada-barra": "https://www.youtube.com/watch?v=6FZHJGzMFEc", // "Barbell Bent Over Row" — Renaissance Periodization
   };
   if (typeof EXERCICIOS === 'undefined') return;
   EXERCICIOS.forEach(e => { if (V[e.id] && !e.video) e.video = V[e.id]; });
