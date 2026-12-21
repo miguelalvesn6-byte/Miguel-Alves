@@ -1,4 +1,4 @@
-// Plano Miguel — off-season de força e potência para CICLISMO e CORRIDA (7 semanas × 2 sessões = 14 sessões).
+// Plano Miguel — off-season de força e potência para CICLISMO e CORRIDA (8 semanas × 2 sessões = 16 sessões).
 // Atleta: treinador de triatlo/endurance experiente, com prática de treino de força e condicionamento híbrido.
 // Estrutura fixa, com relógio em todos os blocos (≈47–60 min no papel; a pliometria é longa de propósito — ajusta a força/condicionamento se precisares):
 //   1 Aquecimento (5 min: ergómetro + mobilidade; a rampa de cargas está nas primeiras voltas da força)
@@ -425,11 +425,63 @@
       ])
     ]);
 
+  // ======================= SEMANA 8 — CONSTRUÇÃO DO NOVO BLOCO =======================
+  S(8, "A", "8–8,5",
+    "Construção do novo bloco: pliometria (pogo, patinador, depth jump de caixa para caixa mais alto e salto de agachamento com halteres mais pesados), agachamento 3 × 3 mais pesado com búlgaro, e 5 rondas com SkiErg, GHD, russian twist, elevações e push press.",
+    "Mais carga do que na semana 7: agachamento a RPE 8–8,5; se a última série da semana 7 saiu fácil, sobe 2,5–5 kg. Depth jump: deixa-te cair da caixa e salta logo para a caixa da frente.",
+    140,
+    [
+      b(1, "Aquecimento", 5, AQUEC_A),
+      b(2, "Pliometria", 16, [
+        i("pogo", "3 × 20", "30 s", EL("rigidez do tornozelo e contacto curto (primer)")),
+        i("saltos-patinador", "3 × 6/lado", "45 s", EL("reatividade lateral com apoio ativo numa perna")),
+        i("depth-jump-caixa", "4 × 4 (cai da caixa de 40 cm → ressalto para a caixa de 60 cm)", "75 s", MAX("força reativa: contacto curto e salto para a caixa")),
+        i("salto-agachamento", "3 × 4 com 2 halteres de 12–16 kg (altura máxima, aterragem suave)", "60 s", POT("potência com carga (força-velocidade)"))
+      ]),
+      b(3, "Força", 15, [
+        i("agachamento-barra", "rampa (50% × 5, 65% × 3, 75% × 2) · depois 3 × 3 a ≈87–90% (RPE 8–8,5)", "2–3 min (o búlgaro entra no descanso)", OBJ("força máxima de extensão do joelho e da anca")),
+        i("split-squat-bulgaro", "3 × 5/perna com halteres mais pesados (RIR 2)", "logo a seguir ao agachamento", OBJ("força unilateral de joelho e anca"))
+      ]),
+      b(4, "Condicionamento", 25, [
+        i("ski-erg", "15 cal", "—", OBJ("motor de corpo inteiro")),
+        i("ghd-abdominais", "12 reps", "—", OBJ("força dos flexores da anca e do abdómen")),
+        i("russian-twist", "20 reps (10/lado) com 10–12 kg", "—", OBJ("força rotacional do tronco")),
+        i("elevacoes", "7 reps", "—", OBJ("força de puxar vertical")),
+        i("push-press", "10 reps (42,5 kg)", "fim da ronda", OBJ("força de empurrar vertical com impulso das pernas"))
+      ])
+    ]);
+
+  S(8, "B", "8–8,5",
+    "Construção do novo bloco: pliometria (pogo, salto em comprimento, saltos em série por 4 caixas e lançamento rotacional à parede), peso morto 3 × 3 mais pesado com trenó, e 5 rondas com SkiErg, afundos com sandbag, floor press, elevações, box jump overs e swings.",
+    "Pelo menos 72 h depois do Dia A. Peso morto a RPE 8–8,5, reset em cada repetição; se a última série da semana 7 saiu fácil, sobe 5 kg. Saltos em série: chão → caixa → chão → caixa, contacto curto no chão. Condicionamento: ritmo que consigas manter nas 5 rondas.",
+    93,
+    [
+      b(1, "Aquecimento", 5, AQUEC_B),
+      b(2, "Pliometria", 15, [
+        i("pogo", "3 × 20", "30 s", EL("rigidez do tornozelo e contacto curto (primer)")),
+        i("salto-comprimento", "4 × 3", "60 s", MAX("potência horizontal da anca com aterragem fixa")),
+        i("saltos-caixas-serie", "3 × 4 caixas em fila (40–50 cm)", "75 s", MAX("potência vertical repetida de caixa em caixa com contacto curto")),
+        i("lancamento-rotacional", "3 × 4/lado (bola de 4–6 kg)", "45 s", POT("potência rotacional da anca e do tronco"))
+      ]),
+      b(3, "Força", 15, [
+        i("peso-morto", "rampa (50% × 5, 65% × 3, 75% × 2) · depois 3 × 3 a ≈88–90% (RPE 8–8,5)", "2–3 min (o trenó entra no descanso)", OBJ("força máxima de extensão da anca")),
+        i("treno-empurrar", "3 × 20 m (mais pesado do que na semana 7)", "logo a seguir ao peso morto", OBJ("força de extensão da anca e do joelho com carga"))
+      ]),
+      b(4, "Condicionamento", 25, [
+        i("ski-erg", "15 cal", "—", OBJ("motor de corpo inteiro")),
+        i("afundo-andar", "12 reps (6/perna) com sandbag ao ombro ou em abraço", "—", OBJ("força unilateral de pernas sob carga")),
+        i("floor-press", "10 reps (2 halteres)", "—", OBJ("força de empurrar horizontal")),
+        i("elevacoes", "7 reps", "—", OBJ("força de puxar vertical")),
+        i("box-jump-over", "10 reps (caixa de 50–60 cm)", "—", OBJ("potência de pernas repetida sob fadiga")),
+        i("kettlebell-swing", "12 reps (24–32 kg)", "fim da ronda", OBJ("potência da extensão da anca"))
+      ])
+    ]);
+
   SESSOES.push(...sessoes);
 
   window.PROGRAMA_OFFSEASON = {
     id: "off-season-pessoal",
-    nome: "Plano Miguel · Off-season força e potência (7 semanas)",
+    nome: "Plano Miguel · Off-season força e potência (8 semanas)",
     objetivo: "Off-season para ciclismo e corrida em sessões cronometradas (≈47–60 min no papel): força máxima primeiro (agachamento, peso morto e búlgaro; ≥85% nas semanas 3–4) e depois a potência (exercícios de potência a partir da semana 4, pico na semana 5), um bloco longo de pliometria específica de corrida (rigidez do tornozelo, hurdle hops, bounding, hops a uma perna, depth/drop jumps; 80–200 contactos por sessão), core (GHD, anti-extensão, anti-rotação, adutores) e um condicionamento funcional de corpo inteiro que começa sempre num ergómetro — sem corrida. 2 sessões por semana.",
     sessoes: sessoes.map((s) => s.id),
     semanas: [
@@ -439,7 +491,8 @@
       { n: 4, foco: "Intensificação + entrada da potência", notas: "E2MOM 18: agachamento 85–87% (+ GHD) e peso morto 87–88% (+ GHD). Pliometria mais reativa e unilateral: hurdle hops a 45–50 cm e a uma perna (20 cm), drop jump (RSI), 4 caixas em série + step-up explosivo (A); skipping máximo, patinador contínuo, bounds de 10 apoios, triplo salto + trap bar (B) (141 + 149 contactos); swings pesados no condicionamento. EMOM 16 (A) e densidade 2 × 7 min (B)." },
       { n: 5, foco: "Pico de expressão de potência", notas: "E2MOM 16 pesado-leve: agachamento (A) e búlgaro com barra (B). Pliometria de pico, poucos saltos máximos com recuperação completa: hurdle hops a 50–60 cm, drop jump a uma perna, depth jump de 40 cm + lançamento para trás de 6 kg (A); bounds máximos medidos, depth jump para comprimento, triplo salto + trap bar a 30–35% (B) (127 + 111 contactos, só 57 e 48 máximos). Intervalos 6 × 30 s (A) e 3 rondas explosivas (B)." },
       { n: 6, foco: "Descarga + testes", notas: "E3MOM 15 com tripla de teste (RPE 9) → 1RM estimado. Pliometria de descarga (92 + 80 contactos): teste 10/5 e reteste do CMJ, do triplo salto e do scoop (A); teste RSI no drop jump e reteste do comprimento e dos 5 bounds (B). Reteste da peça de referência e dos wall balls (A); AMRAP leve (B)." },
-      { n: 7, foco: "Novo bloco de força (depois dos testes)", notas: "Cargas a partir do 1RM estimado na semana 6. Rampa + 3 × 3 a RPE 8: agachamento + búlgaro (A) e peso morto + trenó (B). Pliometria simples de 4 exercícios: pogo, patinador, depth jump de caixa para caixa + salto de agachamento com halteres (A); pogo, salto em comprimento, depth jump de caixa para caixa + slam (B) (132 + 102 contactos). 5 rondas com SkiErg, GHD, russian twist, elevações e push press (A) e 5 rondas com SkiErg, afundos com sandbag, floor press, elevações, box jump overs e swings (B)." }
+      { n: 7, foco: "Novo bloco de força (depois dos testes)", notas: "Cargas a partir do 1RM estimado na semana 6. Rampa + 3 × 3 a RPE 8: agachamento + búlgaro (A) e peso morto + trenó (B). Pliometria simples de 4 exercícios: pogo, patinador, depth jump de caixa para caixa + salto de agachamento com halteres (A); pogo, salto em comprimento, depth jump de caixa para caixa + slam (B) (132 + 102 contactos). 5 rondas com SkiErg, GHD, russian twist, elevações e push press (A) e 5 rondas com SkiErg, afundos com sandbag, floor press, elevações, box jump overs e swings (B)." },
+      { n: 8, foco: "Construção do novo bloco", notas: "Mais carga do que na semana 7: rampa + 3 × 3 a RPE 8–8,5 no agachamento + búlgaro (A) e no peso morto + trenó (B). Pliometria de 4 exercícios: pogo, patinador, depth jump de caixa para caixa (40 → 60 cm) + salto de agachamento com halteres de 12–16 kg (A); pogo, salto em comprimento, saltos em série por 4 caixas + lançamento rotacional (B) (140 + 93 contactos). 5 rondas nos dois dias, com 7 elevações, push press de 42,5 kg (A) e 12 swings (B)." }
     ],
     cobertura: "Em cada semana: pernas pesadas bilaterais (agachamento, peso morto) e unilaterais (búlgaro com halteres ou barra) em E2MOM; core com GHD em todas as sessões (10 → 15 reps, 5 kg ao peito na semana 5); pliometria específica de corrida em todas as sessões (15–21 min): rigidez do tornozelo (tornozelos, pogo no sítio, a avançar, lateral e a uma perna, saltos sobre a linha), reatividade contínua (hurdle hops a duas pernas e a uma perna, zigue-zague, patinador, tesouras, caixas contínuas e em série), padrão de passada (skipping em altura e em comprimento, bounds alternados) e saltos máximos unilaterais/horizontais/RSI (triplo salto, bounds medidos, depth jump para caixa e para comprimento, drop jump a duas pernas e a uma perna, caixa unipodal); Dia A mais vertical/reativo, Dia B mais horizontal; potência em todas as sessões (scoop toss, lançamento para trás, swings explosivos, step-up explosivo, salto carregado, salto com trap bar) e pesado-leve na semana 5; transporte (farmer, sandbag, suitcase); membros superiores através de movimentos funcionais; motor sem corrida (air bike, BikeErg, remo; SkiErg na peça de referência).",
     regras: [
@@ -552,6 +605,18 @@
     "off-s7-dia2": {
       Aquecimento: AQ_B,
       Pliometria: "14 min · 13 séries · elástico 30 s · máximo 60–75 s · potência 45 s · 102 contactos",
+      "Força": "Rampa + 3 séries · peso morto 3 reps pesado + trenó 20 m · 2–3 min entre séries",
+      Condicionamento: "5 rondas por tempo · SkiErg → afundos com sandbag → floor press → elevações → box jump overs → swings · limite 25 min"
+    },
+    "off-s8-dia1": {
+      Aquecimento: AQ_A,
+      Pliometria: "16 min · 13 séries · elástico 30–45 s · máximo 75 s · potência 60 s · 140 contactos",
+      "Força": "Rampa + 3 séries · agachamento 3 reps pesado + búlgaro 5/perna · 2–3 min entre séries",
+      Condicionamento: "5 rondas por tempo · SkiErg → GHD → russian twist → elevações → push press · limite 25 min"
+    },
+    "off-s8-dia2": {
+      Aquecimento: AQ_B,
+      Pliometria: "15 min · 13 séries · elástico 30 s · máximo 60–75 s · potência 45 s · 93 contactos",
       "Força": "Rampa + 3 séries · peso morto 3 reps pesado + trenó 20 m · 2–3 min entre séries",
       Condicionamento: "5 rondas por tempo · SkiErg → afundos com sandbag → floor press → elevações → box jump overs → swings · limite 25 min"
     }
